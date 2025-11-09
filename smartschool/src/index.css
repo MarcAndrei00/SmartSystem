@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom reusable classes */
+.section-padding { @apply py-20 md:py-24; }
+.gradient-text {
+  background: linear-gradient(90deg,#6366f1,#0ea5e9,#10b981);
+  -webkit-background-clip: text;
+  color: transparent;
+}
